@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мир Собак — Справочник пород</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">DogBreeds</div>
+            <nav>
+                <ul>
+                    <li><a href="#">Главная</a></li>
+                    <li><a href="#">Породы</a></li>
+                    <li><a href="#">О проекте</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Узнайте больше о собаках</h1>
+            <p>Ваш путеводитель по миру самых верных друзей человека</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <h2 class="section-title">Популярные породы</h2>
+        <div class="catalog">
+            
+            <div class="dog-card">
+                <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?q=80&w=300&h=200&fit=crop" alt="Золотистый ретривер">
+                <div class="card-content">
+                    <h3>Золотистый ретривер</h3>
+                    <p>Дружелюбная, умная и очень преданная собака. Идеально подходит для семей с детьми.</p>
+                </div>
+            </div>
+
+            <div class="dog-card">
+                <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?q=80&w=300&h=200&fit=crop" alt="Французский бульдог">
+                <div class="card-content">
+                    <h3>Французский бульдог</h3>
+                    <p>Веселый и общительный компаньон. Не требует долгих прогулок и отлично живет в квартире.</p>
+                </div>
+            </div>
+
+            <div class="dog-card">
+                <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?q=80&w=300&h=200&fit=crop" alt="Бигль">
+                <div class="card-content">
+                    <h3>Бигль</h3>
+                    <p>Активная охотничья собака с отличным нюхом. Очень любопытная и энергичная.</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Справочник пород собак. Все права защищены.</p>
+    </footer>
+
+</body>
+</html>
